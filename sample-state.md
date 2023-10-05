@@ -37,7 +37,7 @@
         email: "local_watch_dog@usa.gov"
       }
     }
-    message: {
+    messages: {
       1: {
         id: 1,
         body: "Cats r smelly and so r u",
