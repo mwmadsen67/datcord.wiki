@@ -33,7 +33,7 @@
       },
       2: {
         id: 2,
-        username: "Betsy McChetsky"
+        username: "Betsy McChetsky",
         email: "local_watch_dog@usa.gov"
       }
     }
@@ -42,21 +42,21 @@
         id: 1,
         body: "Cats r smelly and so r u",
         userId: 1,
-        messageableType: Channel
+        messageableType: Channel,
         messageableId: 1
       },
       2: {
         id: 2,
         body: "cool",
-        userId: 2
-        messageableType: Channel
+        userId: 2,
+        messageableType: Channel,
         messageableId: 1
       },
       3: {
         id: 3,
         body: "hi",
         userId: 1,
-        messageableType: Channel
+        messageableType: Channel,
         messageableId: 2
       }
     },
