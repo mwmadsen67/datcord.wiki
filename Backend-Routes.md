@@ -25,7 +25,7 @@
 
 ### `server_subscriptions`
 + `POST /api/server_subscriptions` - add someone to a server
-+ `DELETE /api/server_subscriptions` - remove someone from a server
++ `DELETE /api/server_subscriptions/:id` - remove someone from a server
 
 ### `channels`
 + `GET /api/channels/:id` - fetch one channel and its messages
